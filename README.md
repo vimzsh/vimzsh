@@ -9,11 +9,11 @@ Hi, I'm Veljko. I build AI agents and open-source tools, then show how they work
 
 ### Racechart
 
-You give it a CSV and it gives you a race. It runs on your own computer, and you can bring your own design.
+You give it a CSV and it gives you a race. This one is in my design. It comes with plain themes, and you can make your own.
 
-<a href="https://github.com/vimzsh/racechart"><img src="https://raw.githubusercontent.com/vimzsh/racechart/main/docs/race.gif" alt="A bar chart race of six made-up bike routes. Beacon starts last and finishes first." width="640"></a>
+<a href="https://github.com/vimzsh/racechart"><img src="race.gif" alt="A race of countries by solar power from 2005 to 2024. Germany leads early and China finishes far ahead." width="800"></a>
 
-**[Get Racechart](https://github.com/vimzsh/racechart)**, or see it [race twenty years of solar power](https://vimzsh.com/materials/racechart).
+**[Get Racechart](https://github.com/vimzsh/racechart)** or [watch the 30-second film](https://x.com/vimzsh/status/2137987355189649802).
 
 ### Worth a look
 
