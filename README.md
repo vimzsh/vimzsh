@@ -7,6 +7,10 @@ Hi, I'm Veljko. I build AI agents and open-source tools, then show how they work
 
 **[YouTube](https://www.youtube.com/@vimzsh)** · **[vimzsh.com](https://vimzsh.com)** · **[X](https://x.com/vimzsh)** · **[hello@vimzsh.com](mailto:hello@vimzsh.com)**
 
+### [agent-check](https://github.com/vimzsh/agent-check)
+
+I built this so my coding agents don’t have to read pages of test output. It checks the files they changed, shows what failed and keeps the full logs on disk.
+
 ### Racechart
 
 You give it a CSV and it gives you a race. This one is in my design. It comes with plain themes, and you can make your own.
